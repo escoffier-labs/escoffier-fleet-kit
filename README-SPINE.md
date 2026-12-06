@@ -2,7 +2,7 @@
 
 The fleet contract for every public repo README. `DESIGN.md` owns the visual system and `ILLUSTRATION.md` owns the art; this file owns the README itself: section order, placement, and the conventions that keep two dozen repos reading like one shop.
 
-The reference implementation is [`escoffier-labs/brigade`](https://github.com/escoffier-labs/brigade). When this document and a repo disagree, fix the repo; when this document and brigade disagree, fix this document.
+The reference implementation is [`escoffier-labs/brigadestack`](https://github.com/escoffier-labs/brigadestack). When this document and a repo disagree, fix the repo; when this document and brigadestack disagree, fix this document.
 
 ## Why this exists
 

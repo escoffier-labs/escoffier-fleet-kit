@@ -1,6 +1,6 @@
 # Escoffier Labs Web Design System
 
-Canonical aesthetic reference for all Escoffier Labs websites (brigade.tools,
+Canonical aesthetic reference for all Escoffier Labs websites (brigadestack.com,
 the agentpantry site, and any future project site). Copy this file into each
 site repo and keep it in sync; brigade-site is the reference implementation.
 

@@ -1,6 +1,6 @@
 # Fleet diagrams
 
-One generator so every Escoffier Labs flow diagram shares the brigade.tools /
+One generator so every Escoffier Labs flow diagram shares the brigadestack.com /
 escoffierlabs.dev visual language instead of drifting per render.
 
 ## Why this exists
