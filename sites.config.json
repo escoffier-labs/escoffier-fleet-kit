@@ -1,7 +1,7 @@
 {
   "_comment": "Per-site sync config. version source feeds SITE.version in src/lib/site.ts. source types: gh-release (latest GitHub release tag, the v prefix is inferred from the site's current value), skill-count (count skill dirs in the repo), manual (never auto-touched).",
   "brigade-site": {
-    "repo": "escoffier-labs/brigade",
+    "repo": "escoffier-labs/brigadestack",
     "version": {
       "source": "gh-release"
     }

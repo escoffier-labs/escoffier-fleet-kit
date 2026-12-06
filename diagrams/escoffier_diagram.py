@@ -2,7 +2,7 @@
 """
 Escoffier Labs house diagram generator.
 
-One engine for the fleet's flow diagrams so they all share the brigade.tools /
+One engine for the fleet's flow diagrams so they all share the brigadestack.com /
 escoffierlabs.dev visual language instead of drifting per render. Emits a
 self-contained HTML file; rasterize it with headless Chrome at 2x.
 
